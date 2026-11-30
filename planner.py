@@ -1,3 +1,0 @@
-# planner.py
-
-# TODO skeleton
