@@ -1,0 +1,5 @@
+Alice Johnson,Advisor,Engineering,Engineering Bldg
+Bob Smith,Professor,CS,Killgore Hall
+Carol Lopez,Staff,CS,Engineering Bldg
+David Kim,Instructor,Math,Classroom Center
+Emily Davis,Advisor,Business,Legacy Hall
